@@ -1,0 +1,18 @@
+{
+ "updated": "2026-12-08T00:37:55.660Z",
+ "secRows": 10341,
+ "tickers": 6485,
+ "companies": 6026,
+ "chart": 4676,
+ "noRevenue": 751,
+ "noXbrl": 240,
+ "unsupported": 112,
+ "noReports": 247,
+ "ifrs": 518,
+ "nonUsd": 471,
+ "annualOnly": 1006,
+ "stale": 387,
+ "keptLastGood": 0,
+ "bytes": 34977464,
+ "seconds": 108
+}
